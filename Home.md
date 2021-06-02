@@ -42,8 +42,17 @@ STRUCTURES!
 -Naturally spawning water well
 
 
+ADVANCEMENTS!
 
-STATUS UPDATE: (copied from changelog.txt in version 1.1)
+VexTweaks (default, parent advancement):
+    -Get PETA on the phone (player kills entity)
+    -Toasted Marshsmallow (player kills a Ghast with a projectile)
+    -D R U G S (replaces the advancement: Local Brewery)
+    -Epic Betrayal (happens when a player kills another player with a potion or other magical item)
+    -Ze Architect! (happens when a player places a scaffolding block)
+
+
+STATUS UPDATE: (copied from changelog in v1.1)
 VexTweaks now includes a status feature, simply do /trigger and there will be several options that you can 
 choose:
     -AFK
@@ -53,25 +62,22 @@ choose:
     -PvP
 This will show up in the server tab list along with a color and prefix before your username.
 
+ADVANCEMENTS & ACTIONBAR UPDATE: (copied from changelog in v1.2)
 
+ACTIONBAR:
 
-ADVANCEMENTS & ACTIONBAR UPDATE:
-VexTweaks now includes some new advancements and an actionbar update
+VexTweaks now includes an actionbar feature that is based on work by FungDoo (credits to him for basically all of it, I just fixed some
+small things)
+    -/function vexthegr8:actionbar-settings: toggles parts of the actionbar
+    -Health, Defense, Health & PlayerID all show up on the actionbar and are toggleable via the /function vexthegr8:actionbar-settings command
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+ADVANCEMENTS:
+    -VexTweaks (default, parent advancement):
+        -Get PETA on the phone (player kills entity)
+        -Toasted Marshsmallow (player kills a Ghast with a projectile)
+        -D R U G S (replaces the advancement: Local Brewery)
+        -Epic Betrayal (happens when a player kills another player with a potion or other magical item)
+        -Ze Architect! (happens when a player places a scaffolding block)
 
 
 
@@ -82,7 +88,7 @@ If you have any issues or find any bugs report them at the Github Issues page.
 CREDITS:
     -Uniteds0up (fountain.nbt)
     -FungDoo (work was used for the actionbar)
-    -Advancement Generator
+    -Advancement Generator (https://advancements.thedestruc7i0n.ca/)
 
 
 NOTES: 
