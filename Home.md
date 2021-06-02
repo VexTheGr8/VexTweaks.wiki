@@ -1,4 +1,4 @@
-## VexTweaks ## 
+## VexTweaks Wiki ## 
 
 CRAFTING RECIPES!
 
