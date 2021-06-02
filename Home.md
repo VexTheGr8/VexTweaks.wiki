@@ -1,3 +1,4 @@
+## VexTweaks ## 
 
 CRAFTING RECIPES!
 
@@ -25,6 +26,7 @@ FUNCTIONS!
 -gamerulesconfig (/function vexthegr8:gamerulesconfig) > Changes gamerules to a configruation that I've chosen for optimal playing
 -worldborder (/function vexthegr8:worldborder) > Edits the worldborder to 10K blocks
 -setup (/function vexthegr8:setup) > Sets up a Minecraft world/server 
+-actionbar-settings(/function vexthegr8:actionbar-settings) > actionbar settings
 
 
 STRUCTURES!
@@ -40,6 +42,7 @@ STRUCTURES!
 -Naturally spawning water well
 
 
+
 STATUS UPDATE: (copied from changelog.txt in version 1.1)
 VexTweaks now includes a status feature, simply do /trigger and there will be several options that you can 
 choose:
@@ -48,11 +51,45 @@ choose:
     -Recording
     -Playing
     -PvP
-
 This will show up in the server tab list along with a color and prefix before your username.
-If you have any issues or find any bugs report them at the Github Issues page.
+
+
+
+ADVANCEMENTS & ACTIONBAR UPDATE:
+VexTweaks now includes some new advancements and an actionbar update
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Developer: VexTheGr8
-(This project is open-source, just give me credit if you use elements of my datapack)
+If you have any issues or find any bugs report them at the Github Issues page.
 
-NOTES: for the changelog file just add .txt as a file extension or open it with Notepad (any other text editor works as well)
+CREDITS:
+    -Uniteds0up (fountain.nbt)
+    -FungDoo (work was used for the actionbar)
+    -Advancement Generator
+
+
+NOTES: 
+    -For the changelog file just add .txt as a file extension or open it with Notepad (any other text editor works as well)
+    -If you use any work just give me credit somewhere 
+
+VERSIONS/UPDATES:
+    -v1.0: first release
+    -v1.1: Status Update
+    -v1.2: Advancements & Actionbar Update
