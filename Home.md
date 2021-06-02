@@ -45,21 +45,22 @@ STRUCTURES!
 ADVANCEMENTS!
 
 VexTweaks (default, parent advancement):
-    * Get PETA on the phone (player kills entity)
-    * Toasted Marshsmallow (player kills a Ghast with a projectile)
-    * D R U G S (replaces the advancement: Local Brewery)
-    * Epic Betrayal (happens when a player kills another player with a potion or other magical item)
-    * Ze Architect! (happens when a player places a scaffolding block)
+* Get PETA on the phone (player kills entity)
+* Toasted Marshsmallow (player kills a Ghast with a projectile)
+* D R U G S (replaces the advancement: Local Brewery)
+* Epic Betrayal (happens when a player kills another player with a potion or other magical item)
+* Ze Architect! (happens when a player places a scaffolding block)
 
 
 STATUS UPDATE: (copied from changelog in v1.1)
 VexTweaks now includes a status feature, simply do /trigger and there will be several options that you can 
 choose:
-    * AFK
-    * Live
-    * Recording
-    * Playing
-    * PvP
+* AFK
+* Live
+* Recording
+* Playing
+* PvP
+
 This will show up in the server tab list along with a color and prefix before your username.
 
 ADVANCEMENTS & ACTIONBAR UPDATE: (copied from changelog in v1.2)
@@ -68,16 +69,16 @@ ACTIONBAR:
 
 VexTweaks now includes an actionbar feature that is based on work by FungDoo (credits to him for basically all of it, I just fixed some
 small things)
-    * /function vexthegr8:actionbar* settings: toggles parts of the actionbar
-    * Health, Defense, Health & PlayerID all show up on the actionbar and are toggleable via the /function vexthegr8:actionbar* settings command
+* /function vexthegr8:actionbar* settings: toggles parts of the actionbar
+* Health, Defense, Health & PlayerID all show up on the actionbar and are toggleable via the /function vexthegr8:actionbar* settings command
 
 ADVANCEMENTS:
-    * VexTweaks (default, parent advancement):
-        * Get PETA on the phone (player kills entity)
-        * Toasted Marshsmallow (player kills a Ghast with a projectile)
-        * D R U G S (replaces the advancement: Local Brewery)
-        * Epic Betrayal (happens when a player kills another player with a potion or other magical item)
-        * Ze Architect! (happens when a player places a scaffolding block)
+* VexTweaks (default, parent advancement):
+    * Get PETA on the phone (player kills entity)
+    * Toasted Marshsmallow (player kills a Ghast with a projectile)
+    * D R U G S (replaces the advancement: Local Brewery)
+    * Epic Betrayal (happens when a player kills another player with a potion or other magical item)
+    * Ze Architect! (happens when a player places a scaffolding block)
 
 
 
@@ -86,16 +87,16 @@ Developer: VexTheGr8
 If you have any issues or find any bugs report them at the Github Issues page.
 
 CREDITS:
-    * Uniteds0up (fountain.nbt)
-    * FungDoo (work was used for the actionbar)
-    * Advancement Generator (https://advancements.thedestruc7i0n.ca/)
+* Uniteds0up (fountain.nbt)
+* FungDoo (work was used for the actionbar)
+* Advancement Generator (https://advancements.thedestruc7i0n.ca/)
 
 
 NOTES: 
-    * For the changelog file just add .txt as a file extension or open it with Notepad (any other text editor works as well)
-    * If you use any work just give me credit somewhere 
+* For the changelog file just add .txt as a file extension or open it with Notepad (any other text editor works as well)
+* If you use any work just give me credit somewhere 
 
 VERSIONS/UPDATES:
-    * v1.0: first release
-    * v1.1: Status Update
-    * v1.2: Advancements & Actionbar Update
+* v1.0: first release
+* v1.1: Status Update
+* v1.2: Advancements & Actionbar Update
